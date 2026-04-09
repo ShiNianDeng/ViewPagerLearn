@@ -1,0 +1,92 @@
+# ==============================================
+# 1. Android Studio 核心配置文件（必忽略）
+# ==============================================
+# IDE 配置目录（包含项目设置、插件配置等，本地独有的）
+.idea/
+# 模块配置文件（每个模块自动生成，无需提交）
+*.iml
+# 项目索引文件（本地构建的索引，提交后可能冲突）
+*.iws
+# 编译器临时文件（如断点配置、运行配置的本地缓存）
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/gradle.xml
+.idea/misc.xml
+.idea/jdk.table.xml
+
+# ==============================================
+# 2. 构建输出目录（编译生成的文件，无需提交）
+# ==============================================
+# 全局构建目录（根目录 build）
+/build/
+# 模块构建目录（如 app/build、library/build，通配所有模块）
+*/build/
+# 原生代码构建目录（NDK 编译生成的文件）
+.externalNativeBuild/
+.cxx/
+# 屏幕截图目录（测试时捕获的截图，本地独有的）
+/captures/
+# 签名文件目录（若将签名文件放在项目中，需忽略，避免泄露密钥）
+/signing/
+# 混淆映射文件（ProGuard/R8 生成的 mapping，可选：若需保留可注释）
+*/build/outputs/mapping/
+
+# ==============================================
+# 3. 本地环境配置（不同机器不同，必忽略）
+# ==============================================
+# 本地属性文件（SDK/NDK 路径，本地环境独有的）
+/local.properties
+# 自定义本地配置（如开发者自己的测试配置，非项目通用）
+/local.config
+# 密钥存储文件（签名密钥，绝对不能提交到仓库）
+*.keystore
+*.jks
+*.key
+*.p12
+
+# ==============================================
+# 4. Gradle 相关文件（无需提交的缓存/工具）
+# ==============================================
+# Gradle 本地缓存（依赖缓存、构建缓存，本地独有的）
+.gradle/
+# Gradle Wrapper 执行文件（Windows/Mac/Linux 不同，仓库只需保留 wrapper 配置）
+gradlew
+gradlew.bat
+# Gradle Wrapper JAR（仓库中建议保留 gradle-wrapper.jar？看团队习惯：
+# 保留：确保所有成员使用相同版本的 wrapper；不保留：通过 gradle/wrapper/gradle-wrapper.properties 自动下载）
+# 若团队约定不保留，可打开注释：
+# gradle-wrapper.jar
+# Gradle 构建日志（本地构建日志，无需提交）
+gradle/buildOutputCleanup/
+gradle/daemon/
+gradle/caches/
+
+# ==============================================
+# 5. 系统/工具临时文件（通用忽略）
+# ==============================================
+# Mac 系统隐藏文件（桌面配置、缩略图等）
+.DS_Store
+# Windows 系统隐藏文件（回收站、临时文件等）
+Thumbs.db
+$RECYCLE.BIN/
+# Linux 系统临时文件（如 vim 编辑生成的 .swp 文件）
+*.swp
+*.swo
+# 日志文件（应用运行日志、测试日志，本地独有的）
+*.log
+logs/
+
+# ==============================================
+# 6. 测试相关文件（本地测试生成的文件，无需提交）
+# ==============================================
+# 单元测试/UI 测试报告（本地测试生成的报告）
+*/build/reports/
+# 测试覆盖率报告（如 JaCoCo 生成的覆盖率文件）
+*/build/jacoco/
+# 测试临时文件（如测试用的数据库、缓存）
+/test-data/
+
